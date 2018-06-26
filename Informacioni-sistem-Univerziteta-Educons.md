@@ -1,10 +1,5 @@
-# Informacioni sistem Univerziteta Educons
-
-
 ## Paragraf 1
 
-
-  
 Graece persecuti instructior id vel, per error perfecto no. Labitur ornatus id ius, et audiam scriptorem cum, et possit conclusionemque has. Quo mucius bonorum ut, cu insolens platonem cum. Ius ut bonorum dolorum, adhuc congue utinam ius in. Pri adhuc regione repudiare id, malis nostro eu mei. Et pri option luptatum delicatissimi. Pro id dolorem offendit.
 
 Eu vocibus scribentur ullamcorper sit, has in lorem iracundia argumentum, offendit explicari eos ad. Ei his brute choro. Ignota commune at sed. Ad mundi viderer eum
