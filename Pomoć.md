@@ -26,6 +26,8 @@ Ukoliko ste uneli validno korisnočko ime ili šifru, a prikazuje vam se ovaj ek
 
 ![Primer 2](http://i63.tinypic.com/2j3ihjq.png)
 
+![Primer 2](http://i65.tinypic.com/fouw6.jpg)
+
 Ovo je početna strana softvera gde imate mogućnost da odaberete radnu aktivnost koju želite da obavite pritiskom na dugme u gornjem levom uglu
 
 ![Primer 2](http://i68.tinypic.com/scqob8.png)
@@ -112,6 +114,12 @@ Lista sa tačkama
 
 Ovde možete otvoriti skener mreže klikom na skeniraj mrežu, upravljati sa učionicama klikom na učionicu za koju želite da vodite evidenciju ili upravljati sa korisnicima (u izradi)
 
+
+**Skeniranje mreže**
+
+![Primer 2](http://i66.tinypic.com/5lp8iw.png)
+
+Ukoliko želite da skenirate mrežu, to možete postići tako što ćete uneti željenu podmrežu i kliknuti na dugme počni, a ukoliko želite da zaustavite trenutno skeniranje, to možete postići pritiskom na dugme zaustavi
 
 **Info o učionicama 26 i 29**
 
